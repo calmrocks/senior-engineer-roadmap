@@ -2,13 +2,15 @@
 
 The part worth coming back for. Each issue is a dated snapshot of the senior/staff interview market: what's trending in loops, notable openings, and compensation/hiring data — with links back to the prep material that helps.
 
-**Cadence:** monthly (moving to biweekly as the pipeline matures). Each issue is permanent and dated, so older issues stay useful as a record of how the market moved.
+**Cadence:** published periodically. Each issue is permanent and dated — older issues stay useful as a record of how the market moved.
 
 **[Subscribe / watch the repo](https://github.com/calmrocks/senior-engineer-interview-prep)** to get notified when a new issue lands.
 
 ## Issues
 
-- _First issue coming soon._ Format preview: [TEMPLATE.md](TEMPLATE.md)
+- **[July 2026](2026-07.md)** — front-loaded vesting becomes the default; AI/ML system design as the study focus.
+
+Format reference: [TEMPLATE.md](TEMPLATE.md) · Process: [RUNBOOK.md](RUNBOOK.md)
 
 ---
 
