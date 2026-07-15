@@ -49,16 +49,28 @@ The ladder matches how the loops actually scale. `junior` ≈ new grad / SDE I �
 
 - **[Digest archive](digests/README.md)** — trends, notable job openings, and market data, dated and updated on a cadence. This is the part worth coming back for.
 
+### 🚧 Coming next
+
+Being built to the same standard — complete map for the area, terse and drillable, depth linked to calm.rocks. **[Watch the repo](https://github.com/calmrocks/senior-engineer-interview-prep)** to get notified as each lands.
+
+- **Coding** — pattern taxonomy (recognize the pattern, not memorize the problem) + a level-tagged problem list for senior big-tech loops. Includes the [AI-native coding interview](https://calm.rocks/resources/prepare-interview/coding/ai-native-coding-interview/) — using AI tools in the interview without losing signal.
+- **Behavioral (BQ)** — story archetypes, the STAR-to-senior-signal mapping, and what staff+ rounds probe that senior rounds don't.
+- **AI / ML interviews** — the emerging round types beyond system design: ML fundamentals, applied-LLM design, and how AI-adjacent loops differ from classic SWE loops.
+- **OO Design** — the framework + worked examples for the OO/LLD round.
+
 ---
 
 ## Roadmap
 
-- [x] System Design — complete map + concepts + first worked example
-- [x] Digest engine (format + first issue template)
-- [ ] System Design — fill remaining worked examples from the map
-- [ ] Coding — pattern taxonomy + level-tagged problem list
-- [ ] Behavioral — story archetypes + senior/staff signal guide
-- [ ] OO Design — framework + worked examples
+- [x] **System Design** — complete map + concepts + first worked example
+- [x] **Digest engine** — format + template (first issues landing soon)
+- [ ] **System Design** — fill remaining worked examples from the map
+- [ ] **Coding** — pattern taxonomy + level-tagged problem list
+- [ ] **Behavioral (BQ)** — story archetypes + senior/staff signal guide
+- [ ] **AI / ML interviews** — ML fundamentals + applied-LLM design rounds
+- [ ] **OO Design** — framework + worked examples
+
+*System Design is complete and mapped today. Each area above ships **complete for its scope** rather than partial across all — depth in one area beats blind spots in every area.*
 
 ---
 
