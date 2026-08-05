@@ -48,7 +48,7 @@ This repository is a **structured roadmap** — not a tutorial site. It tells yo
 ### Digests
 - [Market digests](digests/README.md) — periodic snapshots of interview trends, comp data, and what to study
 
-**📬 Get each digest:** [Releases](https://github.com/calmrocks/senior-engineer-interview-prep/releases) (Watch → Custom → Releases for email) · [RSS](https://github.com/calmrocks/senior-engineer-interview-prep/releases.atom)
+**📬 Get each digest:** [Releases](https://github.com/calmrocks/senior-engineer-roadmap/releases) (Watch → Custom → Releases for email) · [RSS](https://github.com/calmrocks/senior-engineer-roadmap/releases.atom)
 
 ### 🚧 Coming next
 - Coding — pattern taxonomy + level-tagged problem list (including AI-native coding rounds)

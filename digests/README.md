@@ -6,10 +6,10 @@ The part worth coming back for. Each issue is a dated snapshot of the senior/sta
 
 ## Get the digest
 
-Each issue is published as a [GitHub Release](https://github.com/calmrocks/senior-engineer-interview-prep/releases), so you can subscribe without watching every issue and PR:
+Each issue is published as a [GitHub Release](https://github.com/calmrocks/senior-engineer-roadmap/releases), so you can subscribe without watching every issue and PR:
 
 - **On GitHub:** Watch → Custom → **Releases** — one email per issue, nothing else.
-- **RSS:** point any reader at [`releases.atom`](https://github.com/calmrocks/senior-engineer-interview-prep/releases.atom).
+- **RSS:** point any reader at [`releases.atom`](https://github.com/calmrocks/senior-engineer-roadmap/releases.atom).
 
 ## Issues
 

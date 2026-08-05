@@ -46,7 +46,7 @@ Some companies add a domain-specific round (ML fundamentals, SRE/systems, securi
 - Pattern recognition over problem memorization
 - Aim for medium fluency; hard problem awareness
 - Know time/space complexity for everything you write
-- *(Coding roadmap coming — [watch the repo](https://github.com/calmrocks/senior-engineer-interview-prep))*
+- *(Coding roadmap coming — [watch the repo](https://github.com/calmrocks/senior-engineer-roadmap))*
 
 ### 3. Behavioral (BQ)
 - Prepare 6–8 core stories covering: ownership, conflict, influence, failure, ambiguity, cross-team
