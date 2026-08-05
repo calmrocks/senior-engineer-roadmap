@@ -13,6 +13,7 @@ Each issue is published as a [GitHub Release](https://github.com/calmrocks/senio
 
 ## Issues
 
+- **[August 2026](2026-08.md)** — AI-assisted rounds go mainstream at big tech; the FDE hiring wave; the market tilts senior.
 - **[July 2026](2026-07.md)** — front-loaded vesting becomes the default; AI/ML system design as the study focus.
 
 Format reference: [TEMPLATE.md](TEMPLATE.md) · Process: [RUNBOOK.md](RUNBOOK.md)
