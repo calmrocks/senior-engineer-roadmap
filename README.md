@@ -21,6 +21,9 @@ This repository is a **structured roadmap** — not a tutorial site. It tells yo
 | Understand the full interview landscape | [Senior Interview Roadmap →](roadmaps/senior-interview-roadmap.md) |
 | Follow a week-by-week study plan | [Interview Plans →](interview-plan/) |
 | Know exactly what to cover in system design | [System Design Roadmap →](system-design/README.md) |
+| Prep the coding rounds | [Coding Roadmap →](coding/README.md) |
+| Prep the behavioral round | [Behavioral Guide →](behavioral/README.md) |
+| Target an AI role (AI Engineer, FDE) | [AI Roles →](ai-roles/README.md) |
 | Review before an interview | [Checklists →](checklists/) |
 | Look up a concept quickly | [Cheatsheets →](cheatsheets/) |
 | Stay current on the market | [Digests →](digests/) |
@@ -35,6 +38,19 @@ This repository is a **structured roadmap** — not a tutorial site. It tells yo
 ### System Design
 - [System Design Roadmap](system-design/README.md) — complete question map, level-tagged (mid / senior / staff)
 - [Core Concepts Cheatsheet](system-design/concepts.md) — the building blocks every design draws on
+- **Free complete walkthroughs:** [RAG System](system-design/walkthroughs/rag-system.md) · [LLM Serving Platform](system-design/walkthroughs/llm-serving.md)
+
+### Coding
+- [Coding Roadmap](coding/README.md) — pattern taxonomy, level-tagged, with representative problems
+- [AI-Native Coding Rounds](coding/ai-native-rounds.md) — the "bring your own IDE" round and how the signal shifts
+
+### Behavioral
+- [Behavioral (BQ) Guide](behavioral/README.md) — 8 story archetypes, senior/staff signal guide, story matrix
+
+### AI Roles
+- [AI Roles Overview](ai-roles/README.md) — the new role landscape and how the loops differ
+- [AI Engineer](ai-roles/ai-engineer.md) — the product engineer building on LLMs
+- [Forward Deployed Engineer](ai-roles/forward-deployed-engineer.md) — the customer-embedded builder
 
 ### Interview Plans
 - [12-Week Full Interview Plan](interview-plan/12-week.md) — week-by-week for a complete senior loop
@@ -51,9 +67,6 @@ This repository is a **structured roadmap** — not a tutorial site. It tells yo
 **📬 Get each digest:** [Releases](https://github.com/calmrocks/senior-engineer-roadmap/releases) (Watch → Custom → Releases for email) · [RSS](https://github.com/calmrocks/senior-engineer-roadmap/releases.atom)
 
 ### 🚧 Coming next
-- Coding — pattern taxonomy + level-tagged problem list (including AI-native coding rounds)
-- Behavioral (BQ) — story archetypes + senior/staff signal guide
-- AI/ML interviews — beyond system design: ML fundamentals + applied-LLM rounds
 - OO Design — framework + worked examples
 - Resources — curated books, papers, talks
 - Templates — prep tracker, interview tracker

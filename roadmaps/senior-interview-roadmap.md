@@ -46,12 +46,12 @@ Some companies add a domain-specific round (ML fundamentals, SRE/systems, securi
 - Pattern recognition over problem memorization
 - Aim for medium fluency; hard problem awareness
 - Know time/space complexity for everything you write
-- *(Coding roadmap coming — [watch the repo](https://github.com/calmrocks/senior-engineer-roadmap))*
+- Follow the [Coding Roadmap](../coding/README.md) — pattern taxonomy with level tags; see also [AI-native rounds](../coding/ai-native-rounds.md) if your target company allows AI tools
 
 ### 3. Behavioral (BQ)
 - Prepare 6–8 core stories covering: ownership, conflict, influence, failure, ambiguity, cross-team
 - Map each story to the level signal you want to show
-- *(BQ roadmap coming)*
+- Follow the [Behavioral Guide](../behavioral/README.md) — story archetypes and the senior/staff signal guide
 
 ### 4. OO / Low-Level Design
 - Know the top 5 design patterns (Strategy, Observer, Factory, Decorator, Command)

@@ -87,8 +87,8 @@ The fastest-growing category — and the one most prep resources miss.
 
 | Question | mid | senior | staff | Walkthrough |
 |---|---|---|---|---|
-| RAG system | 🟡 | 🟢 | 🟢 | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/rag-system-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-map) |
-| LLM serving platform | 🟡 | 🟢 | 🟢 | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/llm-serving-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-map) |
+| RAG system | 🟡 | 🟢 | 🟢 | [**Free walkthrough (in repo) →**](walkthroughs/rag-system.md) · [extended →](https://calm.rocks/resources/prepare-interview/system-design/rag-system-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-map) |
+| LLM serving platform | 🟡 | 🟢 | 🟢 | [**Free walkthrough (in repo) →**](walkthroughs/llm-serving.md) · [extended →](https://calm.rocks/resources/prepare-interview/system-design/llm-serving-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-map) |
 | Vector database | ⚪ | 🟡 | 🟢 | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/vector-database-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-map) |
 | AI agent orchestration | ⚪ | 🟡 | 🟢 | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/agent-orchestration-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-map) |
 

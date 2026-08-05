@@ -33,7 +33,7 @@ A week-by-week plan for a complete senior (L5/E5) loop: system design, coding, b
 | 5–6 | Core patterns | Two pointers, sliding window, binary search, BFS/DFS, heap |
 | 7–8 | Advanced patterns | Dynamic programming, graph algorithms, trie, union-find |
 
-*(Full coding roadmap coming — [watch the repo](https://github.com/calmrocks/senior-engineer-roadmap))*
+Follow the [Coding Roadmap](../coding/README.md) — the 8-week study order there aligns with these weeks.
 
 ## Phase 4 — Full loop + behavioral (weeks 7–10)
 
