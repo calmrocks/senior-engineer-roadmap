@@ -36,8 +36,12 @@ Walk the *same* list every time. Don't rediscover sources each cycle.
 2. **Synthesize (15 min).** Feed the raw scan to an LLM: *"What are the 3 strongest patterns here, and the so-what for a senior candidate?"* You edit the output — never ship it raw.
    - A trend = **repetition across multiple independent reports.** One post is noise; three posts naming the same thing is a trend.
 3. **Curate (20 min).** Pick 3–5 notable openings (with *why notable*), and one comp/hiring data point.
-4. **Write + link (15 min).** Fill `TEMPLATE.md`. Wire links to [the map](../system-design/README.md) and calm.rocks walkthroughs. Choose the "one thing to study" from what the trends point at.
-5. **Publish.** Commit as `digests/YYYY-MM.md`. Update the index in `README.md`. Cross-post the loud version to Reddit/LinkedIn/newsletter.
+4. **Write + link (15 min).** Fill `TEMPLATE.md`. Wire links to [the map](../system-design/README.md) and calm.rocks walkthroughs — every calm.rocks link carries `?utm_source=github&utm_medium=repo&utm_campaign=digest-YYYY-MM`. Choose the "one thing to study" from what the trends point at.
+5. **Publish.** Commit as `digests/YYYY-MM.md`. Update the index in `README.md`. Then create the release — this is what notifies Release-watchers and feeds the RSS/newsletter pipeline:
+   ```
+   gh release create digest-YYYY-MM --title "Digest — Month YYYY" --notes-file digests/YYYY-MM.md
+   ```
+6. **Cross-post.** Post the loud version to Reddit/LinkedIn/newsletter with a link back to the repo.
 
 ## Editorial rules
 
@@ -56,3 +60,5 @@ Walk the *same* list every time. Don't rediscover sources each cycle.
 - [ ] Under 800 words.
 - [ ] Ends with study topic + program CTA.
 - [ ] Filename is `YYYY-MM.md`; index updated.
+- [ ] Every calm.rocks link carries the `utm_campaign=digest-YYYY-MM` params.
+- [ ] GitHub Release created (`digest-YYYY-MM`).

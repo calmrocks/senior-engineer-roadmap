@@ -4,7 +4,12 @@ The part worth coming back for. Each issue is a dated snapshot of the senior/sta
 
 **Cadence:** published periodically. Each issue is permanent and dated — older issues stay useful as a record of how the market moved.
 
-**[Subscribe / watch the repo](https://github.com/calmrocks/senior-engineer-interview-prep)** to get notified when a new issue lands.
+## Get the digest
+
+Each issue is published as a [GitHub Release](https://github.com/calmrocks/senior-engineer-interview-prep/releases), so you can subscribe without watching every issue and PR:
+
+- **On GitHub:** Watch → Custom → **Releases** — one email per issue, nothing else.
+- **RSS:** point any reader at [`releases.atom`](https://github.com/calmrocks/senior-engineer-interview-prep/releases.atom).
 
 ## Issues
 

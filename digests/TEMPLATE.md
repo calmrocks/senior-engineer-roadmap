@@ -32,4 +32,7 @@ Aggregate movement this cycle (public trend data only).
 
 ---
 
-*Prep with the [complete system design map](../system-design/README.md). Want feedback and accountability? [The cohort program →](https://calm.rocks/advisory)*
+*Prep with the [complete system design map](../system-design/README.md). Want feedback and accountability? [The cohort program →](https://calm.rocks/advisory?utm_source=github&utm_medium=repo&utm_campaign=digest-{YYYY-MM})*
+
+<!-- Every calm.rocks link in an issue must carry:
+     ?utm_source=github&utm_medium=repo&utm_campaign=digest-{YYYY-MM} -->

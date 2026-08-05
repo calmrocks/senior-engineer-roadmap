@@ -57,7 +57,7 @@ Some companies add a domain-specific round (ML fundamentals, SRE/systems, securi
 - Know the top 5 design patterns (Strategy, Observer, Factory, Decorator, Command)
 - Practice 2–3 classic OO problems (parking lot, elevator, chess)
 - Less weight at senior; low weight at staff
-- [OO Design Framework →](https://calm.rocks/resources/prepare-interview/object-oriented/oo-design-framework/)
+- [OO Design Framework →](https://calm.rocks/resources/prepare-interview/object-oriented/oo-design-framework/?utm_source=github&utm_medium=repo&utm_campaign=roadmap)
 
 ---
 
@@ -68,11 +68,11 @@ Some companies add a domain-specific round (ML fundamentals, SRE/systems, securi
 | 12+ weeks | Full plan — all rounds, no shortcuts. See [12-week plan](../interview-plan/12-week.md) |
 | 6–8 weeks | System design (priority) + coding refresh + BQ stories |
 | 3–4 weeks | System design checklist + top 20 coding patterns + BQ stories |
-| 1–2 weeks | [Last-minute review checklist](https://calm.rocks/resources/prepare-interview/system-design/last-minute-review-checklist/) + BQ stories only |
+| 1–2 weeks | [Last-minute review checklist](https://calm.rocks/resources/prepare-interview/system-design/last-minute-review-checklist/?utm_source=github&utm_medium=repo&utm_campaign=roadmap) + BQ stories only |
 
 ---
 
 ## Learn more
 
-- **Full guide:** [Senior Backend Interview Prep Plan](https://calm.rocks/resources/prepare-interview/prep-plans/prep-plan-senior-backend/) — calm.rocks
-- **Managing the loop:** [Interview Energy Management](https://calm.rocks/resources/prepare-interview/interview-energy-management/) — calm.rocks
+- **Full guide:** [Senior Backend Interview Prep Plan](https://calm.rocks/resources/prepare-interview/prep-plans/prep-plan-senior-backend/?utm_source=github&utm_medium=repo&utm_campaign=roadmap) — calm.rocks
+- **Managing the loop:** [Interview Energy Management](https://calm.rocks/resources/prepare-interview/interview-energy-management/?utm_source=github&utm_medium=repo&utm_campaign=roadmap) — calm.rocks

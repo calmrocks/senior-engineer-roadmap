@@ -17,7 +17,7 @@ The concepts that appear in nearly every system design interview. Use this as a 
 
 CAP theorem in one line: under a network partition, you choose consistency or availability — you cannot have both.
 
-[Full guide →](https://calm.rocks/resources/prepare-interview/system-design/concepts/consistency-models/)
+[Full guide →](https://calm.rocks/resources/prepare-interview/system-design/concepts/consistency-models/?utm_source=github&utm_medium=repo&utm_campaign=ds-cheatsheet)
 
 ---
 
@@ -30,7 +30,7 @@ CAP theorem in one line: under a network partition, you choose consistency or av
 | **Directory** | Lookup table → shard | Flexible routing | Lookup table is a bottleneck |
 | **Consistent hashing** | Virtual nodes on a ring | Minimal resharding on scale-out | Complexity; hot virtual nodes |
 
-[Full guide →](https://calm.rocks/resources/prepare-interview/system-design/concepts/partitioning-strategies/)
+[Full guide →](https://calm.rocks/resources/prepare-interview/system-design/concepts/partitioning-strategies/?utm_source=github&utm_medium=repo&utm_campaign=ds-cheatsheet)
 
 ---
 
@@ -44,7 +44,7 @@ CAP theorem in one line: under a network partition, you choose consistency or av
 
 Quorum rule: W + R > N guarantees reading at least one node with the latest write.
 
-[Full guide →](https://calm.rocks/resources/prepare-interview/system-design/concepts/replication-strategies/)
+[Full guide →](https://calm.rocks/resources/prepare-interview/system-design/concepts/replication-strategies/?utm_source=github&utm_medium=repo&utm_campaign=ds-cheatsheet)
 
 ---
 
@@ -59,7 +59,7 @@ Quorum rule: W + R > N guarantees reading at least one node with the latest writ
 
 Cache invalidation strategies: TTL (simple), event-driven invalidation (consistent), versioned keys (safe deploys).
 
-[Full guide →](https://calm.rocks/resources/prepare-interview/system-design/concepts/caching-patterns/)
+[Full guide →](https://calm.rocks/resources/prepare-interview/system-design/concepts/caching-patterns/?utm_source=github&utm_medium=repo&utm_campaign=ds-cheatsheet)
 
 ---
 
@@ -73,7 +73,7 @@ Cache invalidation strategies: TTL (simple), event-driven invalidation (consiste
 
 Default to at-least-once + idempotent consumers. Exactly-once is expensive and often not worth it.
 
-[Full guide →](https://calm.rocks/resources/prepare-interview/system-design/concepts/queue-delivery-semantics/)
+[Full guide →](https://calm.rocks/resources/prepare-interview/system-design/concepts/queue-delivery-semantics/?utm_source=github&utm_medium=repo&utm_campaign=ds-cheatsheet)
 
 ---
 
@@ -85,7 +85,7 @@ Default to at-least-once + idempotent consumers. Exactly-once is expensive and o
 | **SSE** | Server pushes events over HTTP stream | ~100ms | Server→client only; auto-reconnect; simple |
 | **WebSocket** | Persistent bidirectional TCP connection | ~10ms | Chat, collaborative editing, live games |
 
-[Full guide →](https://calm.rocks/resources/prepare-interview/system-design/concepts/real-time-connection-patterns/)
+[Full guide →](https://calm.rocks/resources/prepare-interview/system-design/concepts/real-time-connection-patterns/?utm_source=github&utm_medium=repo&utm_campaign=ds-cheatsheet)
 
 ---
 
@@ -99,7 +99,7 @@ Default to at-least-once + idempotent consumers. Exactly-once is expensive and o
 
 Idempotency key: include a unique `request_id` in every mutation so retries are safe.
 
-[Full guide →](https://calm.rocks/resources/prepare-interview/system-design/concepts/distributed-transactions/)
+[Full guide →](https://calm.rocks/resources/prepare-interview/system-design/concepts/distributed-transactions/?utm_source=github&utm_medium=repo&utm_campaign=ds-cheatsheet)
 
 ---
 
@@ -114,4 +114,4 @@ Idempotency key: include a unique `request_id` in every mutation so retries are 
 | Network round trip (same DC) | ~0.5 ms |
 | Network round trip (cross-continent) | ~100 ms |
 
-[Full guide →](https://calm.rocks/resources/prepare-interview/system-design/concepts/capacity-estimation/)
+[Full guide →](https://calm.rocks/resources/prepare-interview/system-design/concepts/capacity-estimation/?utm_source=github&utm_medium=repo&utm_campaign=ds-cheatsheet)

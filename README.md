@@ -2,7 +2,7 @@
 
 > The open-source roadmap for Senior Software Engineer interview preparation and career growth.
 
-This repository is a **structured roadmap** — not a tutorial site. It tells you what to learn, how to prepare, and where to go deep. Full guides and walkthroughs live on [calm.rocks](https://calm.rocks).
+This repository is a **structured roadmap** — not a tutorial site. It tells you what to learn, how to prepare, and where to go deep. Full guides and walkthroughs live on [calm.rocks](https://calm.rocks?utm_source=github&utm_medium=repo&utm_campaign=readme).
 
 ---
 
@@ -23,8 +23,6 @@ This repository is a **structured roadmap** — not a tutorial site. It tells yo
 | Know exactly what to cover in system design | [System Design Roadmap →](system-design/README.md) |
 | Review before an interview | [Checklists →](checklists/) |
 | Look up a concept quickly | [Cheatsheets →](cheatsheets/) |
-| Find books, papers, and talks | [Resources →](resources/) |
-| Track my prep progress | [Templates →](templates/) |
 | Stay current on the market | [Digests →](digests/) |
 
 ---
@@ -49,6 +47,8 @@ This repository is a **structured roadmap** — not a tutorial site. It tells yo
 
 ### Digests
 - [Market digests](digests/README.md) — periodic snapshots of interview trends, comp data, and what to study
+
+**📬 Get each digest:** [Releases](https://github.com/calmrocks/senior-engineer-interview-prep/releases) (Watch → Custom → Releases for email) · [RSS](https://github.com/calmrocks/senior-engineer-interview-prep/releases.atom)
 
 ### 🚧 Coming next
 - Coding — pattern taxonomy + level-tagged problem list (including AI-native coding rounds)
@@ -80,6 +80,6 @@ Spotted a missing topic, broken link, or want to add a cheatsheet? See [CONTRIBU
 
 ## About
 
-Maintained by the team behind [calm.rocks](https://calm.rocks) — interview prep and career resources for engineers navigating senior/staff loops and the AI transition. The plans here are the ones we use and teach in the [cohort program](https://calm.rocks/advisory).
+Maintained by the team behind [calm.rocks](https://calm.rocks?utm_source=github&utm_medium=repo&utm_campaign=readme) — interview prep and career resources for engineers navigating senior/staff loops and the AI transition. The plans here are the ones we use and teach in the [cohort program](https://calm.rocks/advisory?utm_source=github&utm_medium=repo&utm_campaign=readme).
 
 **License:** [CC BY-NC 4.0](LICENSE) — free to share and adapt with attribution, non-commercial use only.

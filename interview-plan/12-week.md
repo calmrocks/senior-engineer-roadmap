@@ -12,8 +12,8 @@ A week-by-week plan for a complete senior (L5/E5) loop: system design, coding, b
 
 | Week | Focus | Do |
 |---|---|---|
-| 1 | SD foundations | [Core concepts](../system-design/concepts.md): consistency, partitioning, replication, caching. [Capacity estimation →](https://calm.rocks/resources/prepare-interview/system-design/concepts/capacity-estimation/) |
-| 2 | Method + coding refresh | [SD tradeoff framework →](https://calm.rocks/resources/prepare-interview/system-design/system-design-tradeoffs/). Refresh data structures (arrays, trees, graphs, hash maps). Review time complexity. |
+| 1 | SD foundations | [Core concepts](../system-design/concepts.md): consistency, partitioning, replication, caching. [Capacity estimation →](https://calm.rocks/resources/prepare-interview/system-design/concepts/capacity-estimation/?utm_source=github&utm_medium=repo&utm_campaign=plan-12-week) |
+| 2 | Method + coding refresh | [SD tradeoff framework →](https://calm.rocks/resources/prepare-interview/system-design/system-design-tradeoffs/?utm_source=github&utm_medium=repo&utm_campaign=plan-12-week). Refresh data structures (arrays, trees, graphs, hash maps). Review time complexity. |
 
 ## Phase 2 — Core system design (weeks 3–6)
 
@@ -49,7 +49,7 @@ A week-by-week plan for a complete senior (L5/E5) loop: system design, coding, b
 | Week | Focus | Do |
 |---|---|---|
 | 11 | Mixed mock sessions | Pick questions at random from [the map](../system-design/README.md). No preparation — simulate interview conditions. |
-| 12 | Final review | [Last-minute SD checklist →](https://calm.rocks/resources/prepare-interview/system-design/last-minute-review-checklist/). Review your BQ stories out loud. [Energy management →](https://calm.rocks/resources/prepare-interview/interview-energy-management/) |
+| 12 | Final review | [Last-minute SD checklist →](https://calm.rocks/resources/prepare-interview/system-design/last-minute-review-checklist/?utm_source=github&utm_medium=repo&utm_campaign=plan-12-week). Review your BQ stories out loud. [Energy management →](https://calm.rocks/resources/prepare-interview/interview-energy-management/?utm_source=github&utm_medium=repo&utm_campaign=plan-12-week) |
 
 ---
 
@@ -65,6 +65,6 @@ You're ready when you can:
 
 ## Learn more
 
-- **Full 9-week SD-only plan:** [System Design Prep Plan →](https://calm.rocks/resources/prepare-interview/prep-plans/system-design-prep-plan/)
-- **Senior backend plan:** [Senior Backend Plan →](https://calm.rocks/resources/prepare-interview/prep-plans/prep-plan-senior-backend/)
-- **Cohort program (accountability + mocks):** [calm.rocks/advisory →](https://calm.rocks/advisory)
+- **Full 9-week SD-only plan:** [System Design Prep Plan →](https://calm.rocks/resources/prepare-interview/prep-plans/system-design-prep-plan/?utm_source=github&utm_medium=repo&utm_campaign=plan-12-week)
+- **Senior backend plan:** [Senior Backend Plan →](https://calm.rocks/resources/prepare-interview/prep-plans/prep-plan-senior-backend/?utm_source=github&utm_medium=repo&utm_campaign=plan-12-week)
+- **Cohort program (accountability + mocks):** [calm.rocks/advisory →](https://calm.rocks/advisory?utm_source=github&utm_medium=repo&utm_campaign=plan-12-week)
