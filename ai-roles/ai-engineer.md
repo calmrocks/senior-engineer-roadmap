@@ -50,6 +50,7 @@ Loops vary by company, but most assemble from these rounds:
 | LLM serving (batching, KV cache, quantization, cost/latency SLOs) | 🟢 | 🟢 | [LLM serving walkthrough →](https://calm.rocks/resources/prepare-interview/system-design/llm-serving-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) |
 | Vector database internals (ANN indexes, filtering, hybrid search) | 🟡 | 🟢 | [Vector DB walkthrough →](https://calm.rocks/resources/prepare-interview/system-design/vector-database-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) |
 | Agent orchestration (planning loops, tool use, state, failure recovery) | 🟡 | 🟢 | [Agent orchestration walkthrough →](https://calm.rocks/resources/prepare-interview/system-design/agent-orchestration-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) |
+| LLM eval platform (golden-set runs, calibrated judges, release gates) | 🟡 | 🟢 | [LLM eval platform walkthrough →](https://calm.rocks/resources/prepare-interview/system-design/llm-eval-platform-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) |
 
 Use the [System Design Checklist](../checklists/system-design.md) structure — it applies unchanged; only the components differ.
 
@@ -61,6 +62,7 @@ Use the [System Design Checklist](../checklists/system-design.md) structure — 
 - Know the toolbox: golden/regression sets, human labeling, LLM-as-judge (and its biases), A/B on product metrics, online vs. offline evals.
 - Be ready for: "You changed the prompt — how do you know you didn't break anything?" and "Users say answers got worse — how do you investigate?"
 - Have one concrete story of measuring and improving LLM output quality. This round rewards experience over theory.
+- Go deeper: [evals framework →](https://calm.rocks/resources/prepare-interview/ai-engineering/evals-framework/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) · [golden sets →](https://calm.rocks/resources/prepare-interview/ai-engineering/golden-sets/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) · [LLM-as-judge →](https://calm.rocks/resources/prepare-interview/ai-engineering/llm-as-judge/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles)
 
 ### 4. Behavioral
 
@@ -85,7 +87,7 @@ Use the [System Design Checklist](../checklists/system-design.md) structure — 
 ## Prep checklist
 
 - [ ] Build one end-to-end LLM project (RAG or agent) with a runnable eval script
-- [ ] Practice the 4 AI design questions above, 45 min each, out loud
+- [ ] Practice the 5 AI design questions above, 45 min each, out loud
 - [ ] Do 2–3 practice sessions coding *with* an AI assistant while narrating your verification steps
 - [ ] Write down your token/cost mental math (context sizes, rough $/1M tokens for model tiers you'd use)
 - [ ] Prepare 2 AI-specific behavioral stories + your standard 6–8 ([roadmap](../roadmaps/senior-interview-roadmap.md))
@@ -97,5 +99,8 @@ Use the [System Design Checklist](../checklists/system-design.md) structure — 
 ## Learn more
 
 - **AI-native coding rounds:** [AI-Native Coding Interview →](https://calm.rocks/resources/prepare-interview/coding/ai-native-coding-interview/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) — calm.rocks
+- **Agents beyond the model call:** [Harness Engineering →](https://calm.rocks/resources/prepare-interview/ai-engineering/harness-engineering/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) — calm.rocks
+- **Security questions:** [Prompt Injection and the Trust Boundary →](https://calm.rocks/resources/prepare-interview/ai-engineering/prompt-injection-and-trust-boundary/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) — calm.rocks
+- **All AI references:** [Reference shelf](README.md#reference-shelf) — this repo
 - **Tradeoff vocabulary for design rounds:** [System Design Tradeoffs →](https://calm.rocks/resources/prepare-interview/system-design/system-design-tradeoffs/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) — calm.rocks
 - **1:1 loop prep:** [Advisory →](https://calm.rocks/advisory?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) — calm.rocks

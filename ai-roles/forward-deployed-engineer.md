@@ -55,6 +55,7 @@ FDE loops blend a senior SWE loop with heavy behavioral/situational screening. C
 - Practice designs where you must **interrogate the prompt first**: budget, data sensitivity, existing systems, who the users are, what "success" means to the customer.
 - Anchor on business value: "what's the smallest thing that proves value in 2 weeks?" beats a grand architecture.
 - Name constraints a real customer would have (compliance, procurement, legacy integration) before the interviewer does.
+- Work through [Scoping a Vague Customer AI Ask →](https://calm.rocks/resources/prepare-interview/ai-engineering/scoping-customer-ai-asks/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) — discovery questions, eval-first metrics, and the scoping doc.
 - The AI/ML design set still applies — [RAG](https://calm.rocks/resources/prepare-interview/system-design/rag-system-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) and [agent orchestration](https://calm.rocks/resources/prepare-interview/system-design/agent-orchestration-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) prompts are natural FDE material.
 
 ### Behavioral / situational (do not under-prepare this)
@@ -99,5 +100,6 @@ Map each to standard senior signals (ownership, conflict, influence) using the [
 ## Learn more
 
 - **LLM serving design (common FDE deep-dive):** [LLM Serving Walkthrough →](https://calm.rocks/resources/prepare-interview/system-design/llm-serving-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) — calm.rocks
+- **All AI references:** [Reference shelf](README.md#reference-shelf) — this repo
 - **Tradeoff vocabulary for ambiguous rounds:** [System Design Tradeoffs →](https://calm.rocks/resources/prepare-interview/system-design/system-design-tradeoffs/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) — calm.rocks
 - **1:1 role targeting and loop prep:** [Advisory →](https://calm.rocks/advisory?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) — calm.rocks

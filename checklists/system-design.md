@@ -74,5 +74,6 @@ Use this checklist to structure every system design practice session and real in
 ## Learn more
 
 - **Common decisions:** [System Design Decisions →](https://calm.rocks/resources/prepare-interview/system-design/concepts/system-design-decisions/?utm_source=github&utm_medium=repo&utm_campaign=sd-checklist)
+- **Patterns + tradeoffs framework:** [System Design Framework →](https://calm.rocks/resources/prepare-interview/system-design/system-design-framework/?utm_source=github&utm_medium=repo&utm_campaign=sd-checklist)
 - **Tradeoff framework:** [Thinking About Tradeoffs →](https://calm.rocks/resources/prepare-interview/system-design/system-design-tradeoffs/?utm_source=github&utm_medium=repo&utm_campaign=sd-checklist)
 - **Day-before review:** [Last-Minute Checklist →](https://calm.rocks/resources/prepare-interview/system-design/last-minute-review-checklist/?utm_source=github&utm_medium=repo&utm_campaign=sd-checklist)

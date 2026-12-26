@@ -32,6 +32,15 @@ Every system design answer is assembled from these building blocks. If any conce
 | **Queue delivery semantics** | At-most / at-least / exactly-once; dedup; ordering | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/concepts/queue-delivery-semantics/?utm_source=github&utm_medium=repo&utm_campaign=sd-concepts) |
 | **Real-time connection patterns** | Long poll, SSE, WebSocket; when to use each | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/concepts/real-time-connection-patterns/?utm_source=github&utm_medium=repo&utm_campaign=sd-concepts) |
 | **API design patterns** | REST vs RPC vs GraphQL; pagination; versioning | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/concepts/api-design-patterns/?utm_source=github&utm_medium=repo&utm_campaign=sd-concepts) |
+## LLM systems
+
+| Concept | What to know | Reference |
+|---|---|---|
+| **LLM inference & KV cache** | Prefill vs decode; batching; prefix caching; quantization | [Full guide →](https://calm.rocks/resources/prepare-interview/ai-engineering/inference-performance-kv-cache/?utm_source=github&utm_medium=repo&utm_campaign=sd-concepts) |
+| **GPU capacity math** | Does the model fit with its KV cache; decode speed; cards per load | [Full guide →](https://calm.rocks/resources/prepare-interview/ai-engineering/gpu-capacity-math/?utm_source=github&utm_medium=repo&utm_campaign=sd-concepts) |
+| **Fine-tune vs RAG vs prompt** | Change the inputs or the weights; which lever comes first | [Full guide →](https://calm.rocks/resources/prepare-interview/ai-engineering/fine-tune-vs-rag-vs-prompt/?utm_source=github&utm_medium=repo&utm_campaign=sd-concepts) |
+
+Evals, agents, and LLM security: see the [AI reference shelf](../ai-roles/README.md#reference-shelf).
 
 ## Interview method
 
@@ -39,4 +48,5 @@ Every system design answer is assembled from these building blocks. If any conce
 |---|---|---|
 | **Capacity estimation** | Back-of-envelope QPS, storage, bandwidth | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/concepts/capacity-estimation/?utm_source=github&utm_medium=repo&utm_campaign=sd-concepts) |
 | **Common design decisions** | The recurring forks and how to reason about them | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/concepts/system-design-decisions/?utm_source=github&utm_medium=repo&utm_campaign=sd-concepts) |
+| **Path patterns & decisions** | Ten path patterns and seven recurring decisions that decompose any question | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/system-design-framework/?utm_source=github&utm_medium=repo&utm_campaign=sd-concepts) |
 | **Aggregation patterns** | Bucketing, sliding windows, retention counters | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/concepts/consecutive-activity-aggregation/?utm_source=github&utm_medium=repo&utm_campaign=sd-concepts) |

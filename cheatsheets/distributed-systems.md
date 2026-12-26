@@ -40,9 +40,9 @@ CAP theorem in one line: under a network partition, you choose consistency or av
 |---|---|---|---|
 | **Leader-follower** | Leader only | Leader or follower | Simple; leader is bottleneck |
 | **Multi-leader** | Any leader | Any | Better write throughput; conflict resolution required |
-| **Leaderless** | Quorum (W nodes) | Quorum (R nodes) | No single point; W+R > N for strong consistency |
+| **Leaderless** | Quorum (W nodes) | Quorum (R nodes) | No single point of failure; tune W and R per workload |
 
-Quorum rule: W + R > N guarantees reading at least one node with the latest write.
+Quorum rule: W + R > N means every read quorum overlaps the latest acknowledged write. That alone is not strong consistency — concurrent writes, sloppy quorums, and partially failed writes can still return stale or conflicting values.
 
 [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/concepts/replication-strategies/?utm_source=github&utm_medium=repo&utm_campaign=ds-cheatsheet)
 
@@ -81,9 +81,9 @@ Default to at-least-once + idempotent consumers. Exactly-once is expensive and o
 
 | Pattern | How | Latency | When to use |
 |---|---|---|---|
-| **Long polling** | Client holds request open until event or timeout | ~1–30s | Simple; works everywhere; high server connections |
-| **SSE** | Server pushes events over HTTP stream | ~100ms | Server→client only; auto-reconnect; simple |
-| **WebSocket** | Persistent bidirectional TCP connection | ~10ms | Chat, collaborative editing, live games |
+| **Long polling** | Client holds request open until event or timeout, then reconnects | Near real-time; a reconnect gap after each response | Simple; works everywhere; extra request overhead per event |
+| **SSE** | Server pushes events over HTTP stream | Real-time (about one network trip) | Server→client only; auto-reconnect; simple |
+| **WebSocket** | Persistent bidirectional TCP connection | Real-time (about one network trip) | Chat, collaborative editing, live games |
 
 [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/concepts/real-time-connection-patterns/?utm_source=github&utm_medium=repo&utm_campaign=ds-cheatsheet)
 

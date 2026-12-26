@@ -6,7 +6,7 @@ BQ is the most under-prepared round at senior+ — and at many companies it's wh
 
 Treat stories as **prepared assets, not improvisation**. You need 6–8 written, rehearsed stories that cover the archetypes below and carry explicit level signals. This guide gives you the archetypes, the senior/staff signal guide, and a story matrix to fill in.
 
-Where this fits: [Senior Interview Roadmap](../roadmaps/senior-interview-roadmap.md) · [12-week plan](../interview-plan/12-week.md) (BQ is week 10 — don't leave it until then to *start writing*).
+Where this fits: [Senior Interview Roadmap](../roadmaps/senior-interview-roadmap.md) · [12-week plan](../interview-plan/12-week.md) (draft one story a week from week 3; week 10 is for finishing and mapping them).
 
 ---
 
@@ -104,6 +104,10 @@ Some companies — Amazon most explicitly — map BQ to a fixed set of **leaders
 ## Learn more
 
 - **Roadmap context:** [Senior Interview Roadmap](../roadmaps/senior-interview-roadmap.md) — where BQ sits in the full loop
-- **Week-by-week plan:** [12-Week Plan](../interview-plan/12-week.md) — BQ prep lands in week 10
+- **Week-by-week plan:** [12-Week Plan](../interview-plan/12-week.md) — one story a week from week 3, finished in week 10
+- **What each story should show:** [Behavioral Framework for Senior+ →](https://calm.rocks/resources/prepare-interview/behavioral/behavioral-framework/?utm_source=github&utm_medium=repo&utm_campaign=behavioral) — calm.rocks
+- **Leading without managing:** [Structuring Leadership Stories →](https://calm.rocks/resources/prepare-interview/behavioral/leadership-stories/?utm_source=github&utm_medium=repo&utm_campaign=behavioral) — calm.rocks
+- **Meta loops:** [Meta Signals Decoded →](https://calm.rocks/resources/prepare-interview/behavioral/meta-signals-decoded/?utm_source=github&utm_medium=repo&utm_campaign=behavioral) — calm.rocks
+- **Project-management round:** [Project Management Interview for Engineers →](https://calm.rocks/resources/prepare-interview/behavioral/project-management-interview/?utm_source=github&utm_medium=repo&utm_campaign=behavioral) — calm.rocks
 - **Pacing the loop:** [Interview Energy Management](https://calm.rocks/resources/prepare-interview/interview-energy-management/?utm_source=github&utm_medium=repo&utm_campaign=behavioral) — calm.rocks
 - **Mock BQ with feedback:** [Advisory / cohort program](https://calm.rocks/advisory?utm_source=github&utm_medium=repo&utm_campaign=behavioral) — calm.rocks

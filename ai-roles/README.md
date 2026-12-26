@@ -65,6 +65,25 @@ Don't skip the classic foundation — AI-role loops still include standard round
 
 ---
 
+## Reference shelf
+
+Short references for the prep items above, all on calm.rocks.
+
+| Topic | What it covers | Link |
+|---|---|---|
+| **Evals mindset** | One-variable comparisons, gates, turning failures into tests | [Read →](https://calm.rocks/resources/prepare-interview/ai-engineering/evals-framework/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) |
+| **Golden sets** | What to pin, which cases to cover, metrics, regression use | [Read →](https://calm.rocks/resources/prepare-interview/ai-engineering/golden-sets/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) |
+| **LLM-as-judge** | Judge prompts, rubric anchoring, calibration against humans | [Read →](https://calm.rocks/resources/prepare-interview/ai-engineering/llm-as-judge/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) |
+| **Fine-tune vs RAG vs prompt** | The order of levers and what each costs | [Read →](https://calm.rocks/resources/prepare-interview/ai-engineering/fine-tune-vs-rag-vs-prompt/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) |
+| **Harness engineering** | Context, tools, verification loops, budgets, MCP and Skills | [Read →](https://calm.rocks/resources/prepare-interview/ai-engineering/harness-engineering/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) |
+| **Inference & KV cache** | Prefill vs decode, batching, prefix caching, quantization | [Read →](https://calm.rocks/resources/prepare-interview/ai-engineering/inference-performance-kv-cache/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) |
+| **GPU capacity math** | Model fit, decode speed, cards per load | [Read →](https://calm.rocks/resources/prepare-interview/ai-engineering/gpu-capacity-math/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) |
+| **Prompt injection & trust boundary** | Direct and indirect injection, PII, excessive agency | [Read →](https://calm.rocks/resources/prepare-interview/ai-engineering/prompt-injection-and-trust-boundary/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) |
+| **Best practices & anti-patterns** | Do/don't sheet across the applied-LLM stack | [Read →](https://calm.rocks/resources/prepare-interview/ai-engineering/llm-best-practices-anti-patterns/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) |
+| **Scoping a customer AI ask** | Discovery, eval-first metrics, the scoping doc | [Read →](https://calm.rocks/resources/prepare-interview/ai-engineering/scoping-customer-ai-asks/?utm_source=github&utm_medium=repo&utm_campaign=ai-roles) |
+
+---
+
 ## Role pages
 
 - **[AI Engineer →](ai-engineer.md)** — the product engineer building on LLMs: loop breakdown, round-by-round prep, failure modes, checklist

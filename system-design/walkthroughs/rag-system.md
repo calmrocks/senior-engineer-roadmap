@@ -149,5 +149,7 @@ Most quality failures are **retrieval** failures — evaluate there first.
 
 - **Extended version with more diagrams and variations:** [RAG System Walkthrough →](https://calm.rocks/resources/prepare-interview/system-design/rag-system-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-walkthroughs)
 - **Deeper on the index itself:** [Vector Database Walkthrough →](https://calm.rocks/resources/prepare-interview/system-design/vector-database-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-walkthroughs)
+- **Building the eval set:** [Golden Sets →](https://calm.rocks/resources/prepare-interview/ai-engineering/golden-sets/?utm_source=github&utm_medium=repo&utm_campaign=sd-walkthroughs) · [LLM-as-Judge →](https://calm.rocks/resources/prepare-interview/ai-engineering/llm-as-judge/?utm_source=github&utm_medium=repo&utm_campaign=sd-walkthroughs)
+- **"Can't we just fine-tune it?":** [Fine-Tune vs RAG vs Prompt →](https://calm.rocks/resources/prepare-interview/ai-engineering/fine-tune-vs-rag-vs-prompt/?utm_source=github&utm_medium=repo&utm_campaign=sd-walkthroughs)
 - **The serving side:** [LLM serving platform](llm-serving.md) (in this repo)
 - **Tradeoff framework:** [System Design Tradeoffs →](https://calm.rocks/resources/prepare-interview/system-design/system-design-tradeoffs/?utm_source=github&utm_medium=repo&utm_campaign=sd-walkthroughs)

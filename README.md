@@ -42,13 +42,14 @@ This repository is a **structured roadmap** — not a tutorial site. It tells yo
 
 ### Coding
 - [Coding Roadmap](coding/README.md) — pattern taxonomy, level-tagged, with representative problems
-- [AI-Native Coding Rounds](coding/ai-native-rounds.md) — the "bring your own IDE" round and how the signal shifts
+- [AI-Native Coding Rounds](coding/ai-native-rounds.md) — AI-assisted rounds, from big-tech sandboxes to "bring your own IDE"
 
 ### Behavioral
 - [Behavioral (BQ) Guide](behavioral/README.md) — 8 story archetypes, senior/staff signal guide, story matrix
 
 ### AI Roles
 - [AI Roles Overview](ai-roles/README.md) — the new role landscape and how the loops differ
+- [AI Reference Shelf](ai-roles/README.md#reference-shelf) — evals, agents, inference, and LLM security
 - [AI Engineer](ai-roles/ai-engineer.md) — the product engineer building on LLMs
 - [Forward Deployed Engineer](ai-roles/forward-deployed-engineer.md) — the customer-embedded builder
 

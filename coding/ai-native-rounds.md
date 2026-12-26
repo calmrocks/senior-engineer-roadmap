@@ -2,14 +2,15 @@
 
 ## Overview
 
-A growing number of companies run "bring your own IDE" coding rounds where AI assistants (Copilot, Cursor, Claude) are permitted — or required. The problems are bigger and more realistic because the assistant handles boilerplate; the evaluation shifts from writing code to **directing and auditing** it.
+A growing number of companies, big tech included, run coding rounds where an AI assistant is permitted — or required. Some let you bring your own IDE (Copilot, Cursor, Claude); others provide a sandboxed assistant inside their interview platform. The problems are bigger and more realistic because the assistant handles boilerplate; the evaluation shifts from writing code to **directing and auditing** it.
 
 **Know which loop you're walking into.** As a general pattern:
 
 | Loop type | Who tends to run it | AI assistant policy |
 |---|---|---|
-| Classic algorithmic | Large established tech companies (FAANG-style loops) | Usually banned; bare shared editor |
-| AI-permitted | Progressive startups, scale-ups | Allowed, evaluated on how you use it |
+| Classic algorithmic | Still common in FAANG-style loops, often alongside an AI-assisted round | Usually banned; bare shared editor |
+| AI-assisted, company sandbox | Big tech — candidates report these at Meta, Stripe, and Amazon ([August 2026 digest](../digests/2026-08.md)) | Assistant provided in the platform; may be told not to emit full solutions |
+| AI-permitted, your own IDE | Progressive startups, scale-ups | Allowed, evaluated on how you use it |
 | AI-required | AI-native companies, AI-tooling teams | Expected; not using it is itself a negative signal |
 
 Policies vary by company and change fast — **ask your recruiter directly** what tools are allowed before the round. Prepping only classic-style for an AI-native loop (or vice versa) is a common and avoidable mistake. See [../ai-roles/](../ai-roles/) for the broader AI-role interview landscape.
@@ -34,6 +35,7 @@ The interviewer is watching **how you work**, not just what you produce: what yo
 Classic drills don't transfer directly. Practice working **with** an assistant on realistic tasks:
 
 - **Feature in an unfamiliar codebase** — clone a mid-size open-source repo, pick an open issue, implement it with the assistant. Practice orienting fast: ask the AI to map the architecture, then verify its map yourself.
+- **PR review** — take an open pull request, judge whether it should merge, and defend the call. Reviewing or repairing real code is the most commonly reported AI-round task.
 - **Debugging** — take a failing test or reported bug and drive the assistant through hypothesis → instrumentation → fix. Don't accept the first proposed fix; make it prove the root cause.
 - **Refactoring** — have the assistant restructure a module, then review the diff line by line as if it were a teammate's PR.
 - **Prompting skills** — give context (constraints, style, edge cases) up front; ask for a plan before code on anything non-trivial; iterate in small verifiable steps.

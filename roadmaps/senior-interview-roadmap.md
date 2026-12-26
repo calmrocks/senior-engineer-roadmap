@@ -46,18 +46,21 @@ Some companies add a domain-specific round (ML fundamentals, SRE/systems, securi
 - Pattern recognition over problem memorization
 - Aim for medium fluency; hard problem awareness
 - Know time/space complexity for everything you write
-- Follow the [Coding Roadmap](../coding/README.md) — pattern taxonomy with level tags; see also [AI-native rounds](../coding/ai-native-rounds.md) if your target company allows AI tools
+- Follow the [Coding Roadmap](../coding/README.md) — pattern taxonomy with level tags; see also [AI-native rounds](../coding/ai-native-rounds.md) since many loops now include an AI-assisted round
+- Working list: [70 LeetCode problems by pattern →](https://calm.rocks/resources/prepare-interview/coding/leetcode-faang/?utm_source=github&utm_medium=repo&utm_campaign=roadmap)
 
 ### 3. Behavioral (BQ)
 - Prepare 6–8 core stories covering: ownership, conflict, influence, failure, ambiguity, cross-team
 - Map each story to the level signal you want to show
 - Follow the [Behavioral Guide](../behavioral/README.md) — story archetypes and the senior/staff signal guide
+- Deciding what each story should show: [Behavioral Framework →](https://calm.rocks/resources/prepare-interview/behavioral/behavioral-framework/?utm_source=github&utm_medium=repo&utm_campaign=roadmap)
 
 ### 4. OO / Low-Level Design
 - Know the top 5 design patterns (Strategy, Observer, Factory, Decorator, Command)
 - Practice 2–3 classic OO problems (parking lot, elevator, chess)
 - Less weight at senior; low weight at staff
 - [OO Design Framework →](https://calm.rocks/resources/prepare-interview/object-oriented/oo-design-framework/?utm_source=github&utm_medium=repo&utm_campaign=roadmap)
+- Amazon tests this inside a coding round: [Logical & Maintainable →](https://calm.rocks/resources/prepare-interview/coding/amazon-logical-maintainable/?utm_source=github&utm_medium=repo&utm_campaign=roadmap)
 
 ---
 

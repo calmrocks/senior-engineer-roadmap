@@ -15,36 +15,35 @@ A week-by-week plan for a complete senior (L5/E5) loop: system design, coding, b
 | 1 | SD foundations | [Core concepts](../system-design/concepts.md): consistency, partitioning, replication, caching. [Capacity estimation →](https://calm.rocks/resources/prepare-interview/system-design/concepts/capacity-estimation/?utm_source=github&utm_medium=repo&utm_campaign=plan-12-week) |
 | 2 | Method + coding refresh | [SD tradeoff framework →](https://calm.rocks/resources/prepare-interview/system-design/system-design-tradeoffs/?utm_source=github&utm_medium=repo&utm_campaign=plan-12-week). Refresh data structures (arrays, trees, graphs, hash maps). Review time complexity. |
 
-## Phase 2 — Core system design (weeks 3–6)
+## Phase 2 — System design + coding (weeks 3–9)
 
-| Week | Focus | Questions to practice |
-|---|---|---|
-| 3 | Feeds & social | News feed, chat system |
-| 4 | Storage & infrastructure | URL shortener, distributed KV store, distributed cache |
-| 5 | Counting & ranking | Top-K / trending, ad click aggregation, metrics & monitoring |
-| 6 | Coordination & delivery | Rate limiter, distributed queue, job scheduler |
+Each week pairs one system design category with one step of the coding study order. Split your hours roughly in half; if you only have 5, do one design question instead of the full list.
 
-**Practice method:** 45-min solo attempt → read the walkthrough → write down 3 things your answer missed.
+| Week | System design | Questions to practice | Coding patterns |
+|---|---|---|---|
+| 3 | Feeds & social | News feed, chat system | Arrays & two pointers, hash maps & sets |
+| 4 | Storage & infrastructure | URL shortener, distributed KV store, distributed cache | Sliding window, binary search |
+| 5 | Counting & ranking | Top-K / trending, ad click aggregation, metrics & monitoring | Trees & BST, graphs (BFS/DFS) |
+| 6 | Coordination & delivery | Rate limiter, distributed queue, job scheduler | Heaps & top-K, intervals, linked lists |
+| 7 | File storage + commerce | File storage/sync, order processing, flash sale | Stacks & monotonic stack, backtracking |
+| 8 | Real-time + geo | Video streaming, geospatial matching | Dynamic programming |
+| 9 | AI/ML systems | RAG, LLM serving, vector database — the fastest-growing category | Advanced graphs, tries |
 
-## Phase 3 — Coding patterns (weeks 5–8, parallel with SD)
+**System design method:** 45-min solo attempt → read the walkthrough → write down 3 things your answer missed.
 
-| Week | Focus | Resources |
-|---|---|---|
-| 5–6 | Core patterns | Two pointers, sliding window, binary search, BFS/DFS, heap |
-| 7–8 | Advanced patterns | Dynamic programming, graph algorithms, trie, union-find |
+**Coding:** follow the [Coding Roadmap](../coding/README.md) — its 8-week study order is weeks 3–10 here. Pick problems from the [70-problem list by pattern →](https://calm.rocks/resources/prepare-interview/coding/leetcode-faang/?utm_source=github&utm_medium=repo&utm_campaign=plan-12-week)
 
-Follow the [Coding Roadmap](../coding/README.md) — the 8-week study order there aligns with these weeks.
+**Behavioral, in the background:** draft one story a week (about 20 minutes, bullets only) so week 10 is editing, not writing.
 
-## Phase 4 — Full loop + behavioral (weeks 7–10)
+## Phase 3 — OO design + behavioral (week 10)
 
-| Week | Focus | Do |
-|---|---|---|
-| 7 | File storage + commerce | File storage/sync, order processing, flash sale |
-| 8 | Real-time + geo | Video streaming, geospatial matching |
-| 9 | AI/ML systems | RAG, LLM serving, vector database — the fastest-growing category |
-| 10 | BQ stories | Write 6–8 stories: ownership, conflict, influence, failure, ambiguity, cross-team. Map each to the level signal you're targeting. |
+| Focus | Do |
+|---|---|
+| OO design | [OO design framework →](https://calm.rocks/resources/prepare-interview/object-oriented/oo-design-framework/?utm_source=github&utm_medium=repo&utm_campaign=plan-12-week). Practice 2 classics (parking lot, elevator), 45 min each. Skip if your loop has no OO round. |
+| BQ stories | Finish 6–8 stories: ownership, conflict, influence, failure, ambiguity, cross-team. Map each to the level signal you're targeting. [Behavioral framework →](https://calm.rocks/resources/prepare-interview/behavioral/behavioral-framework/?utm_source=github&utm_medium=repo&utm_campaign=plan-12-week) |
+| Coding | One mixed timed set — no new patterns |
 
-## Phase 5 — Polish and mock (weeks 11–12)
+## Phase 4 — Polish and mock (weeks 11–12)
 
 | Week | Focus | Do |
 |---|---|---|

@@ -46,6 +46,7 @@ Legend: 🟢 core · 🟡 stretch / differentiator · ⚪ skip at this level
 | Distributed cache | 🟡 | 🟢 | 🟢 | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/distributed-cache-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-map) |
 | Distributed database | ⚪ | 🟡 | 🟢 | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/distributed-database-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-map) |
 | File storage & sync (Dropbox) | 🟡 | 🟢 | 🟢 | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/file-storage-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-map) |
+| Distributed file system (GFS/HDFS) | ⚪ | 🟡 | 🟢 | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/distributed-file-system-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-map) |
 | CDN | ⚪ | 🟡 | 🟢 | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/cdn-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-map) |
 
 **Key concept:** partitioning + replication + consistency model is the spine of every storage answer.
@@ -78,6 +79,7 @@ Legend: 🟢 core · 🟡 stretch / differentiator · ⚪ skip at this level
 | Order processing | 🟡 | 🟢 | 🟢 | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/order-processing-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-map) |
 | Flash sale system | 🟡 | 🟢 | 🟢 | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/flash-deal-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-map) |
 | Auction system | ⚪ | 🟡 | 🟢 | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/auction-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-map) |
+| Price aggregator (partner fan-out) | 🟡 | 🟢 | 🟢 | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/price-aggregator-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-map) |
 
 **Key concept:** distributed transactions (saga, 2PC), idempotency keys, oversell prevention.
 
@@ -91,6 +93,11 @@ The fastest-growing category — and the one most prep resources miss.
 | LLM serving platform | 🟡 | 🟢 | 🟢 | [**Free walkthrough (in repo) →**](walkthroughs/llm-serving.md) · [extended →](https://calm.rocks/resources/prepare-interview/system-design/llm-serving-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-map) |
 | Vector database | ⚪ | 🟡 | 🟢 | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/vector-database-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-map) |
 | AI agent orchestration | ⚪ | 🟡 | 🟢 | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/agent-orchestration-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-map) |
+| Batched inference API | ⚪ | 🟡 | 🟢 | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/batched-inference-api-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-map) |
+| Model weight distribution (GPU fleet) | ⚪ | 🟡 | 🟢 | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/model-weight-distribution-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-map) |
+| LLM evaluation platform | ⚪ | 🟡 | 🟢 | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/llm-eval-platform-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-map) |
+| LLM red-teaming harness | ⚪ | 🟡 | 🟢 | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/red-team-harness-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-map) |
+| Prompt playground (product design) | 🟡 | 🟢 | 🟢 | [Full guide →](https://calm.rocks/resources/prepare-interview/system-design/prompt-playground-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-map) |
 
 **Key concept:** embedding + ANN retrieval, the RAG pipeline, LLM serving tradeoffs (batching, KV cache, quantization).
 
@@ -108,6 +115,8 @@ The fastest-growing category — and the one most prep resources miss.
 
 ## Learn more
 
+- **Patterns + tradeoffs framework:** [System Design Framework →](https://calm.rocks/resources/prepare-interview/system-design/system-design-framework/?utm_source=github&utm_medium=repo&utm_campaign=sd-map)
+- **LLM concepts behind §7:** [AI engineering references](../ai-roles/README.md#reference-shelf) — this repo
 - **Tradeoff thinking:** [System Design Tradeoffs →](https://calm.rocks/resources/prepare-interview/system-design/system-design-tradeoffs/?utm_source=github&utm_medium=repo&utm_campaign=sd-map)
 - **Common decisions:** [System Design Decisions →](https://calm.rocks/resources/prepare-interview/system-design/concepts/system-design-decisions/?utm_source=github&utm_medium=repo&utm_campaign=sd-map)
 - **Day-before review:** [Last-Minute Checklist →](https://calm.rocks/resources/prepare-interview/system-design/last-minute-review-checklist/?utm_source=github&utm_medium=repo&utm_campaign=sd-map)

@@ -80,7 +80,7 @@ flowchart LR
 | Precision | 70B weights | Tradeoff |
 |---|---|---|
 | fp16/bf16 | 140 GB | Quality baseline; needs multi-GPU |
-| int8 | ~70 GB | Near-baseline quality; halves memory, fits one 80 GB GPU |
+| int8 | ~70 GB | Near-baseline quality; halves memory. Fits one 80 GB GPU only on paper: ~10 GB left for KV cache is ~8 requests at 4K context, so plan on 2+ GPUs |
 | int4 | ~35 GB | Noticeable quality risk — must re-run evals per task |
 
 Fewer bytes also = faster decode (memory-bandwidth-bound). Staff-level nuance: quantize the KV cache too (fp8/int8) — it's often the bigger memory consumer at high concurrency; and never ship a quantized model without task-level eval comparison.
@@ -136,6 +136,9 @@ Fewer bytes also = faster decode (memory-bandwidth-bound). Staff-level nuance: q
 ## Learn more
 
 - **Extended version with more diagrams and variations:** [LLM Serving Walkthrough →](https://calm.rocks/resources/prepare-interview/system-design/llm-serving-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-walkthroughs)
+- **The levers in depth:** [LLM Inference Performance and the KV Cache →](https://calm.rocks/resources/prepare-interview/ai-engineering/inference-performance-kv-cache/?utm_source=github&utm_medium=repo&utm_campaign=sd-walkthroughs)
+- **The estimate, step by step:** [GPU Capacity Math →](https://calm.rocks/resources/prepare-interview/ai-engineering/gpu-capacity-math/?utm_source=github&utm_medium=repo&utm_campaign=sd-walkthroughs)
+- **Related questions:** [Batched Inference API →](https://calm.rocks/resources/prepare-interview/system-design/batched-inference-api-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-walkthroughs) · [Model Weight Distribution →](https://calm.rocks/resources/prepare-interview/system-design/model-weight-distribution-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-walkthroughs)
 - **The retrieval side:** [RAG system](rag-system.md) (in this repo)
 - **Multi-step LLM systems:** [Agent Orchestration Walkthrough →](https://calm.rocks/resources/prepare-interview/system-design/agent-orchestration-walkthrough/?utm_source=github&utm_medium=repo&utm_campaign=sd-walkthroughs)
 - **Tradeoff framework:** [System Design Tradeoffs →](https://calm.rocks/resources/prepare-interview/system-design/system-design-tradeoffs/?utm_source=github&utm_medium=repo&utm_campaign=sd-walkthroughs)

@@ -11,7 +11,7 @@ At senior+, the coding round tests more than getting the answer:
 - **Communication** — narrating the approach, tradeoffs, and complexity as you go
 - **Judgment** — choosing the right structure and knowing why, not pattern-matching blindly
 
-Interviewing at an AI-native company or a startup that allows Copilot/Cursor? Read [AI-Native Coding Rounds](ai-native-rounds.md) — the evaluation signal is different.
+Many loops, big tech included, now add an AI-assisted round next to the classic one. Ask your recruiter, then read [AI-Native Coding Rounds](ai-native-rounds.md) — the evaluation signal is different.
 
 Legend: 🟢 core · 🟡 stretch / differentiator · ⚪ skip at this level
 
@@ -84,8 +84,8 @@ Legend: 🟢 core · 🟡 stretch / differentiator · ⚪ skip at this level
 
 | Pattern | mid | senior | staff | Representative problems |
 |---|---|---|---|---|
-| Top-K with a heap | 🟢 | 🟢 | 🟢 | Kth Largest Element in an Array, Top K Frequent Elements |
-| Two heaps | ⚪ | 🟡 | 🟢 | Find Median from Data Stream, Task Scheduler |
+| Top-K with a heap | 🟢 | 🟢 | 🟢 | Kth Largest Element in an Array, Top K Frequent Elements, Task Scheduler |
+| Two heaps | ⚪ | 🟡 | 🟢 | Find Median from Data Stream, Sliding Window Median |
 
 ### 10. Intervals
 
@@ -133,7 +133,7 @@ The bar is not "harder problems at higher levels" — it's the same problems hel
 
 - **Timed.** 25 minutes per medium, hard stop. Interviews don't grant extensions; untimed practice builds false confidence.
 - **Out loud.** Narrate your approach before writing code, and your reasoning while writing. This is the single biggest gap between practice and the real round.
-- **No autocomplete for classic rounds.** Most big-company loops are still a bare shared editor (CoderPad-style). Drill without Copilot/IntelliSense so syntax is automatic. (Reverse this for [AI-native rounds](ai-native-rounds.md).)
+- **No autocomplete for classic rounds.** Most big-company loops still include at least one round in a bare shared editor (CoderPad-style). Drill without Copilot/IntelliSense so syntax is automatic. (Reverse this for [AI-native rounds](ai-native-rounds.md).)
 - **Pattern-first review.** After every problem, write one line: "this was pattern X because Y." Missing the pattern is the real failure to fix, not the missed edge case.
 - **Redo, don't collect.** Re-solving 50 problems until they're clean beats a first pass through 300.
 
@@ -141,24 +141,28 @@ The bar is not "harder problems at higher levels" — it's the same problems hel
 
 ## 8-week pattern study order
 
-Aligns with Phase 3 (weeks 5–8) of the [12-week plan](../interview-plan/12-week.md), then extends into hard-pattern depth. Compressing to 4 weeks? Do weeks 1–4 only.
+Runs as weeks 3–10 of the [12-week plan](../interview-plan/12-week.md), alongside system design. Compressing to 4 weeks? Do weeks 1–4 only.
 
 | Week | Patterns | 12-week plan |
 |---|---|---|
-| 1 | Arrays & two pointers · Hash maps & sets | Plan week 5 |
-| 2 | Sliding window · Binary search & variants | Plan week 5–6 |
-| 3 | Trees & BST · Graphs (BFS/DFS) | Plan week 6 |
+| 1 | Arrays & two pointers · Hash maps & sets | Plan week 3 |
+| 2 | Sliding window · Binary search & variants | Plan week 4 |
+| 3 | Trees & BST · Graphs (BFS/DFS) | Plan week 5 |
 | 4 | Heaps & top-K · Intervals · Linked lists | Plan week 6 |
 | 5 | Stacks & monotonic stack · Backtracking | Plan week 7 |
-| 6 | Dynamic programming (1-D, then grid) | Plan week 7–8 |
-| 7 | Graphs (topological sort, union-find, shortest path) · Tries | Plan week 8 |
-| 8 | Mixed timed sets at random — simulate interview conditions | Polish |
+| 6 | Dynamic programming (1-D, then grid) | Plan week 8 |
+| 7 | Graphs (topological sort, union-find, shortest path) · Tries | Plan week 9 |
+| 8 | Mixed timed sets at random — simulate interview conditions | Plan week 10 |
 
 ---
 
 ## Learn more
 
 - **AI-assisted rounds:** [AI-Native Coding Rounds](ai-native-rounds.md) — this repo
+- **Problem list by pattern:** [70-Problem LeetCode List →](https://calm.rocks/resources/prepare-interview/coding/leetcode-faang/?utm_source=github&utm_medium=repo&utm_campaign=coding) — calm.rocks
+- **Running the round:** [The Senior Coding Interview at Big Tech →](https://calm.rocks/resources/prepare-interview/coding/faang-coding-interview/?utm_source=github&utm_medium=repo&utm_campaign=coding) — calm.rocks
+- **Multi-level practical rounds (CodeSignal-style):** [Practical Coding Round →](https://calm.rocks/resources/prepare-interview/coding/practical-coding-interview/?utm_source=github&utm_medium=repo&utm_campaign=coding) — calm.rocks
+- **Amazon's clean-code round:** [Logical & Maintainable →](https://calm.rocks/resources/prepare-interview/coding/amazon-logical-maintainable/?utm_source=github&utm_medium=repo&utm_campaign=coding) — calm.rocks
 - **Where coding fits in the full loop:** [Senior Interview Roadmap](../roadmaps/senior-interview-roadmap.md) — this repo
 - **Full prep plan:** [Senior Backend Prep Plan →](https://calm.rocks/resources/prepare-interview/prep-plans/prep-plan-senior-backend/?utm_source=github&utm_medium=repo&utm_campaign=coding) — calm.rocks
 - **Accountability + mock interviews:** [Cohort program →](https://calm.rocks/advisory?utm_source=github&utm_medium=repo&utm_campaign=coding) — calm.rocks
