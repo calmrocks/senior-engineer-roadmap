@@ -2,6 +2,14 @@
 
 *Published {YYYY-MM-DD}. The senior/staff interview market this cycle.*
 
+## TL;DR
+
+- **{Strongest trend}** — {the so-what for a senior candidate, one line}.
+- **{Trend 2}** — {one line}.
+- **{Comp / hiring takeaway}** — {one line}.
+
+---
+
 ## 📈 Interview trends
 
 What's showing up in loops right now.
@@ -14,9 +22,9 @@ What's showing up in loops right now.
 
 A curated few worth knowing about (not a full list). Level and why-it's-notable included.
 
-| Company | Role | Level | Why notable |
-|---|---|---|---|
-| {Company} | {Title} | {senior/staff} | {context} |
+| Company | Role | Level | Why notable | Link |
+|---|---|---|---|---|
+| {Company} | {Title} | {senior/staff} | {context} | [→]({posting URL}) |
 
 ## 📊 Comp & hiring data
 

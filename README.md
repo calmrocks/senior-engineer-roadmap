@@ -76,11 +76,11 @@ This repository is a **structured roadmap** — not a tutorial site. It tells yo
 
 ## Level guide
 
-| Tag | Level | Target |
-|---|---|---|
-| 🟢 Core | Must know at this level | —  |
-| 🟡 Stretch | Differentiator / appears occasionally | — |
-| ⚪ Skip | Not tested at this level yet | — |
+| Tag | Meaning |
+|---|---|
+| 🟢 Core | Must know at this level |
+| 🟡 Stretch | Differentiator / appears occasionally |
+| ⚪ Skip | Not tested at this level yet |
 
 Levels: `junior` ≈ SDE I · `mid` ≈ SDE II · `senior` ≈ SDE III / L5 / E5 · `staff` ≈ L6+ / E6+
 
