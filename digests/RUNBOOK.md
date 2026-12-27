@@ -37,9 +37,10 @@ Walk the *same* list every time. Don't rediscover sources each cycle.
    - A trend = **repetition across multiple independent reports.** One post is noise; three posts naming the same thing is a trend.
 3. **Curate (20 min).** Pick 3–5 notable openings (with *why notable*), and one comp/hiring data point.
 4. **Write + link (15 min).** Fill `TEMPLATE.md`. Wire links to [the map](../system-design/README.md) and calm.rocks walkthroughs — every calm.rocks link carries `?utm_source=github&utm_medium=repo&utm_campaign=digest-YYYY-MM`. Choose the "one thing to study" from what the trends point at.
-5. **Publish.** Commit as `digests/YYYY-MM.md`. Update the index in `README.md`. Then create the release — this is what notifies Release-watchers and feeds the RSS/newsletter pipeline:
+5. **Publish.** Commit as `digests/YYYY-MM.md`. Update the index in `README.md`. Then create the release — this is what notifies Release-watchers and feeds the RSS/newsletter pipeline. Relative links (`../`) break in release pages and emails, so expand them to full GitHub URLs in the release notes; the file itself keeps relative links. Push to `main` first, then run from the repo root:
    ```
-   gh release create digest-YYYY-MM --title "Digest — Month YYYY" --notes-file digests/YYYY-MM.md
+   sed 's#](\.\./#](https://github.com/calmrocks/senior-engineer-roadmap/blob/main/#g' digests/YYYY-MM.md |
+     gh release create digest-YYYY-MM --title "Digest — Month YYYY" --notes-file -
    ```
 6. **Cross-post.** Post the loud version to Reddit/LinkedIn/newsletter with a link back to the repo.
 
@@ -61,4 +62,4 @@ Walk the *same* list every time. Don't rediscover sources each cycle.
 - [ ] Ends with study topic + program CTA.
 - [ ] Filename is `YYYY-MM.md`; index updated.
 - [ ] Every calm.rocks link carries the `utm_campaign=digest-YYYY-MM` params.
-- [ ] GitHub Release created (`digest-YYYY-MM`).
+- [ ] GitHub Release created (`digest-YYYY-MM`), with no relative links in its notes.
